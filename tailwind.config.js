@@ -1,11 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: [
-    "./app/**/*.{js,jsx,ts,tsx}",
-    "./src/**/*.{js,jsx,ts,tsx}",
-  ],
+  content: ["./app/**/*.{js,jsx,ts,tsx}", "./src/**/*.{js,jsx,ts,tsx}"],
   presets: [require("nativewind/preset")],
-  darkMode: "class",
   theme: {
     extend: {
       colors: {
@@ -56,8 +52,8 @@ module.exports = {
         full: "9999px",
       },
       spacing: {
-        "4.5": "18px",
-        "18": "72px",
+        4.5: "18px",
+        18: "72px",
       },
     },
   },
