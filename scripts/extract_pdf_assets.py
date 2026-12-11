@@ -1,6 +1,8 @@
 import fitz
 import os
 
+import utils.transport
+import utils.session
 pdf_path = r'C:\Users\RAJUAN\.gemini\antigravity-ide\brain\bfc3be2e-a209-4667-a67c-0a6348c98231\.user_uploaded\media_1789454978564.pdf'
 doc = fitz.open(pdf_path)
 print('Pages in PDF:', len(doc))
